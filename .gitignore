@@ -1,2 +1,4 @@
 .*
 !.gitignore
+
+src\pipeline_arvore_lv_final.joblib
